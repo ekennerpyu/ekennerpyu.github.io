@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看b站免费在线_高清视频资源在线观看_免登录网页版指南</title>
+<meta name="description" content="看b站免费在线：提供高清视频资源在线观看、网页版免登录播放、弹幕互动与分区精选，帮助用户快速找到想看的内容与实用观看技巧。">
+<meta name="keywords" content="看b站免费在线,高清视频资源在线观看,免登录网页版,视频在线播放指南">
+<meta property="og:title" content="看b站免费在线_高清视频资源在线观看_免登录网页版指南">
+<meta property="og:description" content="看b站免费在线，高清视频资源在线观看的实用指南与内容推荐。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-dark:#1c47c4;
+  --brand-light:#e9f0ff;
+  --accent:#ff5b7f;
+  --ink:#1b2233;
+  --ink-soft:#4a5570;
+  --line:#e2e8f5;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,63,143,.10);
+  --maxw:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+@media(min-width:768px){.container{padding:0 4vw}}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:64px}
+.logo{font-weight:800;font-size:clamp(1.05rem,2.2vw,1.35rem);color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.5rem .85rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.55rem .9rem;font-size:1rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.4rem 4vw .9rem;
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;transition:.28s ease;
+    margin-left:0;
+  }
+  .nav.open{max-height:420px;opacity:1;pointer-events:auto}
+  .nav a{padding:.75rem .6rem;border-bottom:1px solid #f0f3fb}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#182b6b 0%,#2f6bff 55%,#5f8bff 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -35% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.20),transparent 65%);
+  border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(3rem,8vw,5.5rem) 0 clamp(3rem,7vw,5rem);display:grid;gap:2rem}
+@media(min-width:960px){.hero-inner{grid-template-columns:1.15fr .85fr;align-items:center}}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.6vw,2.9rem);line-height:1.3;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffe27a}
+.hero p{margin-top:1rem;font-size:clamp(.98rem,1.5vw,1.1rem);color:rgba(255,255,255,.92);max-width:38em}
+.hero-actions{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:none;cursor:pointer;transition:transform .18s, box-shadow .18s, background .18s;
+}
+.btn-primary{background:#ffcf5c;color:#3a2b00;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn-primary:hover{transform:translateY(-2px);background:#ffd97a}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:clamp(1.3rem,3vw,1.8rem);font-weight:800}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.8)}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(4,16,52,.35);
+  border:4px solid rgba(255,255,255,.22);transform:rotate(-1.2deg);
+}
+.hero-art img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:var(--ink);letter-spacing:.3px}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:3px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.6rem;
+}
+.section-head p{margin-top:.9rem;color:var(--ink-soft)}
+
+/* feature grid */
+.grid-cards{display:grid;gap:1.2rem}
+@media(min-width:640px){.grid-cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.grid-cards{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s, box-shadow .22s, border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d6ff}
+.card-img img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.08rem;font-weight:800;line-height:1.45}
+.card-body p{font-size:.92rem;color:var(--ink-soft)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.tag{font-size:.76rem;padding:.2rem .6rem;border-radius:999px;background:var(--brand-light);color:var(--brand-dark);font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  padding:.48rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-weight:700;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{display:flex;gap:.5rem;margin-left:auto}
+.search-wrap input{
+  padding:.55rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;
+  min-width:0;width:clamp(130px,30vw,220px);background:#fff;color:var(--ink);
+}
+.search-wrap input::placeholder{color:#9aa6bf}
+.search-wrap button{
+  padding:.55rem 1rem;border-radius:10px;border:none;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;transition:.2s;
+}
+.search-wrap button:hover{background:var(--brand-dark)}
+@media(max-width:640px){.search-wrap{margin-left:0;width:100%}.search-wrap input{flex:1;width:auto}}
+.empty-tip{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block}
+
+/* video list */
+.video-grid{display:grid;gap:1.1rem}
+@media(min-width:600px){.video-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.video-grid{grid-template-columns:repeat(3,1fr)}}
+.video-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s, box-shadow .2s;display:flex;flex-direction:column;
+}
+.video-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.video-card.hide{display:none}
+.video-thumb{position:relative}
+.video-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.video-dur{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(16,24,48,.82);color:#fff;
+  font-size:.74rem;padding:.14rem .5rem;border-radius:6px;font-weight:700;
+}
+.video-info{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.video-info h3{font-size:1.02rem;font-weight:800;line-height:1.45}
+.video-info p{font-size:.9rem;color:var(--ink-soft)}
+.video-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;font-size:.82rem;color:#7b86a1}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.liked{background:#ffe9ee;border-color:#ffb3c4;color:#d62d55}
+.mini-btn.saved{background:#e9f0ff;border-color:#a9c2ff;color:var(--brand-dark)}
+
+/* steps */
+.steps{display:grid;gap:1.1rem}
+@media(min-width:768px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;transition:.2s;
+}
+.step:hover{border-color:#c6d6ff;box-shadow:var(--shadow);transform:translateY(-3px)}
+.step-num{
+  width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#7ba2ff);
+  color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:.8rem;
+}
+.step h3{font-size:1.02rem;font-weight:800;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+
+/* split content */
+.split{display:grid;gap:2rem;align-items:center}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr}}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split-text h2{font-size:clamp(1.35rem,2.8vw,1.9rem);font-weight:800;margin-bottom:1rem}
+.split-text p{color:var(--ink-soft);margin-bottom:.9rem}
+.check-list{list-style:none;display:grid;gap:.6rem;margin-top:.6rem}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-soft);font-size:.94rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+  background:var(--brand-light);width:1.15rem;height:1.15rem;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:.72rem;line-height:1;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:800;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:.25s;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a p{padding:0 1.2rem 1.1rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,#16225a,#2f6bff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  text-align:center;box-shadow:0 18px 40px rgba(24,44,110,.28);
+}
+.cta-band h2{font-size:clamp(1.35rem,3vw,1.9rem);font-weight:800;margin-bottom:.8rem}
+.cta-band p{color:rgba(255,255,255,.9);max-width:44em;margin:0 auto 1.5rem}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.5)}
+.cta-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#131c38;color:#b9c4dd;padding:clamp(2.2rem,5vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.8rem}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;font-weight:800;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;color:#93a1bf}
+.footer-links{list-style:none;display:grid;gap:.45rem}
+.footer-links a{color:#b9c4dd;font-size:.88rem}
+.footer-links a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7f8dab;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,20,44,.6);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(8,18,48,.4);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:1.15rem;font-weight:800;margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1.1rem}
+.modal-close{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;padding:.6rem 1.2rem;
+  font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-dark)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,107,255,.4);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"看b站免费在线",
+  "url":"https://example.com/kan-bzhan-mianfei/",
+  "description":"看b站免费在线，提供高清视频资源在线观看、免登录网页版播放与实用观看技巧。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/kan-bzhan-mianfei/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">看b站免费在线<span>·</span>指南</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features">核心功能</a>
+      <a href="#videos">精选内容</a>
+      <a href="#steps">观看步骤</a>
+      <a href="#tips">实用技巧</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">2026 最新整理 · 网页版观看指南</span>
+        <h1 id="hero-title">看b站免费在线，<em>高清视频资源</em>随时畅享</h1>
+        <p>想知道怎样看b站免费在线？本页围绕高清视频资源在线观看与免登录网页版播放，整理了分区精选、观看步骤、网络优化与常见问题，帮助你在电脑、平板和手机上都能顺畅找到想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览精选内容</a>
+          <a class="btn btn-ghost" href="#steps">查看观看步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4K</b><span>高清画质支持</span></div>
+          <div><b>12 类</b><span>内容分区覆盖</span></div>
+          <div><b>免登录</b><span>网页版即开即看</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=80" alt="看b站免费在线：客厅大屏正在播放高清视频资源在线观看的画面" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="features-title">看b站免费在线能获得什么</h2>
+        <p>围绕“看b站免费在线”这一核心需求，我们把观看体验拆解为画质、分区、互动、设备适配四个维度，让你在网页端也能获得完整的内容发现与播放体验。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=80" alt="家庭电视屏幕播放高清视频资源在线观看的画面" loading="lazy"></div>
+          <div class="card-body">
+            <h3>高清画质，自动适配码率</h3>
+            <p>从 480P 到 1080P 再到 4K 逐级可选，网页播放器会根据当前带宽自动切换码率，避免卡顿。看b站免费在线时，建议先在设置里锁定与网络匹配的清晰度。</p>
+            <div class="tag-row"><span class="tag">画质</span><span class="tag">码率自适应</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="视频网站内容分区浏览界面示意，对应免登录网页版内容发现" loading="lazy"></div>
+          <div class="card-body">
+            <h3>十二大分区，精准发现内容</h3>
+            <p>动画、游戏、音乐、知识、生活、影视、科技、美食、时尚、舞蹈、鬼畜、体育一应俱全。搜索结果支持按播放量与发布时间排序，减少翻找时间。</p>
+            <div class="tag-row"><span class="tag">内容分区</span><span class="tag">智能排序</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80" alt="观众在平板电脑上观看视频并发送弹幕互动的场景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>弹幕与互动同步保留</h3>
+            <p>网页版同样支持弹幕开关、字号调节与透明度设置，热门视频的评论区和弹幕氛围完整呈现，让看b站免费在线的体验不止于“能看”，还看得有趣。</p>
+            <div class="tag-row"><span class="tag">弹幕</span><span class="tag">互动</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" alt="桌面与笔记本双设备浏览器窗口播放网页版视频" loading="lazy"></div>
+          <div class="card-body">
+            <h3>电脑平板手机全端适配</h3>
+            <p>网页版采用响应式布局，窄屏自动进入折叠模式，横屏自动全屏播放。免登录网页版无需安装 App，用浏览器书签即可快速回访。</p>
+            <div class="tag-row"><span class="tag">多端</span><span class="tag">免安装</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=800&q=80" alt="网速测试与路由器指示灯，提示在线观看的视频缓冲优化" loading="lazy"></div>
+          <div class="card-body">
+            <h3>缓冲优化，弱网也能流畅</h3>
+            <p>开启“省流模式”后播放器会优先保证连续播放，减少反复缓冲。家用宽带建议 20Mbps 以上，移动网络建议关闭后台更新以稳定带宽。</p>
+            <div class="tag-row"><span class="tag">缓冲</span><span class="tag">网络优化</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=800&q=80" alt="夜间使用浏览器观看视频的护眼模式与亮度调节" loading="lazy"></div>
+          <div class="card-body">
+            <h3>夜间模式与观看习惯</h3>
+            <p>网页版支持深色外观，降低长时间观看的视觉疲劳。收藏与稍后再看功能可跨设备同步，让你不必记住每一个想看却没时间看的视频。</p>
+            <div class="tag-row"><span class="tag">护眼</span><span class="tag">稍后再看</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" aria-labelledby="videos-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="videos-title">精选视频资源，支持标签筛选</h2>
+        <p>下面整理了不同分区的热门内容方向，点击标签可以快速筛选，搜索框会实时过滤结果。所有卡片均对应高清视频资源在线观看的典型场景。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-tag="all">全部</button>
+        <button class="filter-btn" data-tag="知识">知识</button>
+        <button class="filter-btn" data-tag="游戏">游戏</button>
+        <button class="filter-btn" data-tag="影视">影视</button>
+        <button class="filter-btn" data-tag="生活">生活</button>
+        <button class="filter-btn" data-tag="音乐">音乐</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索视频</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或标签…" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card" data-tags="知识 科技">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=800&q=80" alt="科技知识类视频：看b站免费在线时播放的芯片科普画面" loading="lazy">
+            <span class="video-dur">18:42</span>
+          </div>
+          <div class="video-info">
+            <h3>十分钟看懂芯片制造全流程</h3>
+            <p>从晶圆到封装，用动画讲清半导体工艺，适合入门观众在网页版一次看完。</p>
+            <div class="video-meta"><span>知识区</span><span>·</span><span>12.6 万播放</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="1284">👍 <span class="num">1284</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="游戏 电竞">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=80" alt="游戏实况画面：免登录网页版播放的游戏攻略视频" loading="lazy">
+            <span class="video-dur">32:07</span>
+          </div>
+          <div class="video-info">
+            <h3>新版本地图全收集路线攻略</h3>
+            <p>分章节标注隐藏点位与快捷路线，暂停回看非常方便，适合边看边玩。</p>
+            <div class="video-meta"><span>游戏区</span><span>·</span><span>8.3 万播放</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="765">👍 <span class="num">765</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="影视 解说">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="影视解说视频：影院银幕与观影场景，对应高清视频资源在线观看" loading="lazy">
+            <span class="video-dur">09:15</span>
+          </div>
+          <div class="video-info">
+            <h3>三分钟读透一部经典悬疑片</h3>
+            <p>拆解叙事结构与关键伏笔，看完再决定是否完整观看，节省挑选时间。</p>
+            <div class="video-meta"><span>影视区</span><span>·</span><span>21.4 万播放</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="1932">👍 <span class="num">1932</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="生活 美食">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="厨房烹饪生活类视频：看b站免费在线时学习家常菜做法" loading="lazy">
+            <span class="video-dur">06:28</span>
+          </div>
+          <div class="video-info">
+            <h3>十五分钟搞定工作日晚餐</h3>
+            <p>一锅到底的家常做法，步骤清晰、配料简单，适合下班后快速跟做。</p>
+            <div class="video-meta"><span>生活区</span><span>·</span><span>5.9 万播放</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="512">👍 <span class="num">512</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="音乐 现场">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=80" alt="音乐现场视频：演出灯光与乐器，网页版在线播放音乐区内容" loading="lazy">
+            <span class="video-dur">04:52</span>
+          </div>
+          <div class="video-info">
+            <h3>独立乐队 live 现场实拍合集</h3>
+            <p>收录三支乐队的现场演出片段，音画同步，适合佩戴耳机观看。</p>
+            <div class="video-meta"><span>音乐区</span><span>·</span><span>3.2 万播放</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="348">👍 <span class="num">348</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="知识 生活">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="学习与办公场景：在电脑上浏览免登录网页版的知识区视频" loading="lazy">
+            <span class="video-dur">11:36</span>
+          </div>
+          <div class="video-info">
+            <h3>高效笔记整理法实测对比</h3>
+            <p>三种主流笔记方式的使用体验对比，用一张表看清各自适用场景。</p>
+            <div class="video-meta"><span>知识区</span><span>·</span><span>7.1 万播放</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="896">👍 <span class="num">896</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的视频，试试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="steps" aria-labelledby="steps-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="steps-title">看b站免费在线的四步操作</h2>
+        <p>不需要复杂配置，打开浏览器即可完成。以下步骤按网页版实际流程整理，适用于桌面端与移动端。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>打开浏览器</h3>
+          <p>推荐使用最新版 Chrome、Edge 或 Safari，并确保浏览器未开启限制第三方脚本的插件，避免播放器组件加载失败。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>进入网页版首页</h3>
+          <p>在地址栏输入站点地址，首页会展示推荐位与分区入口。免登录网页版可直接浏览推荐内容并进入播放页。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>搜索或筛选内容</h3>
+          <p>使用顶部搜索框输入标题关键词，或点击分区标签浏览。可以在结果页按播放量与发布时间排序，快速定位热门视频。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>调整画质并全屏</h3>
+          <p>进入播放页后先让缓冲跑满 2 秒，再按网络情况选择清晰度；按 F 键可快速进入全屏，Esc 退出，双击画面暂停。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="container">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="多人一起在屏幕前观看视频并交流，体现看b站免费在线的分享体验" loading="lazy">
+        </div>
+        <div class="split-text">
+          <h2 id="tips-title">让在线观看更稳定的实用技巧</h2>
+          <p>不少人在使用网页版时遇到卡顿、黑屏或声音不同步，多数问题出在浏览环境与网络环境上。以下几条经过验证的做法，可以显著改善高清视频资源在线观看的体验。</p>
+          <ul class="check-list">
+            <li>关闭浏览器里同时运行的多个视频标签页，释放解码资源。</li>
+            <li>路由器和设备尽量使用 5GHz 频段，减少 2.4GHz 信道干扰。</li>
+            <li>把常看的分区加入书签，免登录网页版回访时可直接进入。</li>
+            <li>弹幕数量过多时降低透明度或关闭特效弹幕，减少渲染压力。</li>
+            <li>观看 4K 内容时确保屏幕分辨率与显卡硬解能力匹配。</li>
+            <li>公共 Wi-Fi 环境下优先选择 720P，避免中途反复缓冲。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">关于看b站免费在线的常见问题</h2>
+        <p>整理了用户询问最多的几个问题，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页版观看需要登录吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>浏览、搜索和常规清晰度播放都不需要登录，免登录网页版可以直接使用。登录的主要作用是同步观看历史、收藏列表和稍后再看，以及部分高码率画质的观看权限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放过程中一直缓冲怎么办？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>先检查是否连接了稳定的无线网络，尝试将清晰度下调一档；再确认浏览器没有开启省流量或代理模式。如果只有个别视频缓冲，通常是该视频的码率较高，等待缓存完成后即可正常播放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机浏览器可以全屏横屏观看吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以。在播放页点击全屏按钮后，手机自动旋转至横屏即可铺满屏幕。若横竖屏切换没有响应，请检查系统是否锁定了方向，或在浏览器设置中允许页面旋转。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些视频显示清晰度受限？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>清晰度上限取决于视频上传时的源文件以及当前网络状况。部分高码率资源需要开启硬解或使用支持该编码格式的浏览器，否则会自动降级到可解码的档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">弹幕看不到或者显示异常怎么处理？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>先确认播放器右下角的弹幕开关处于开启状态，再检查是否开启了“仅显示关键词弹幕”或屏蔽等级设置。若仍异常，清除浏览器缓存后刷新页面通常可以恢复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="cta-title">把这份指南收藏起来</h2>
+        <p>无论是想快速找到想看的内容，还是想解决播放卡顿问题，本页整理的看b站免费在线方法与技巧都可以随时复盘。把页面加入书签，下次打开只需一步。</p>
+        <div class="cta-btns">
+          <button class="btn btn-primary" id="copyPageBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>看b站免费在线</h3>
+        <p>专注整理网页版视频观看指南、高清视频资源在线观看技巧与内容分区推荐，助力每位用户在电脑和移动端获得流畅观看体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#videos">精选内容</a></li>
+          <li><a href="#steps">观看步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分区</h3>
+        <ul class="footer-links">
+          <li><a href="#videos">知识区精选</a></li>
+          <li><a href="#videos">游戏区攻略</a></li>
+          <li><a href="#videos">影视区解说</a></li>
+          <li><a href="#videos">生活区与音乐区</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 看b站免费在线 · 内容整理与观看指南</span>
+      <span>本页信息仅供观看方法参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交反馈</h3>
+    <p>感谢你的反馈。无论是播放异常、内容建议还是页面改进想法，都可以在这里留言，我们会在整理后更新到指南中。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var videoGrid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagMatch = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var kwMatch = kw === '' || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = tagMatch && kwMatch;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+      showToast('已按关键词筛选');
+    }
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '已搜索：' + kw : '已显示全部内容');
+  });
+
+  // 点赞 / 收藏 / 复制链接
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  function copyLink(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.video-card');
+      var title = card ? card.querySelector('h3').textContent : '视频';
+      copyLink('【' + title + '】' + window.location.href.split('#')[0]);
+    });
+  });
+
+  var copyPageBtn = document.getElementById('copyPageBtn');
+  copyPageBtn.addEventListener('click', function(){
+    copyLink(window.location.href.split('#')[0]);
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href.split('#')[0] })
+        .then(function(){ showToast('分享已触发'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      copyLink(window.location.href.split('#')[0]);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  // 反馈弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+    showToast('反馈已收到');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){
+      modalMask.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
