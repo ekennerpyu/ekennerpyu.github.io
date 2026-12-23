@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>利哥最后一战_拳赛信息全记录_拳迷现场回顾</title>
+<meta name="description" content="利哥最后一战专题：赛事时间、对阵名单、门票信息、现场回顾与拳迷讨论。利哥最后一战资讯持续更新，记录这场告别之战的每个回合。">
+<meta name="keywords" content="利哥最后一战,拳赛,告别战,拳迷,赛事回顾">
+<meta name="theme-color" content="#16543f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#16543f;
+  --brand-2:#2f8f6b;
+  --brand-soft:#e6f2ec;
+  --ink:#1b2421;
+  --ink-2:#46574f;
+  --line:#d8e4dd;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --accent:#e4a11b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,84,63,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand-2);color:#fff;}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand);}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(22,84,63,.28);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.site-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem;}
+.site-nav a{position:relative;padding:.2rem 0;color:var(--ink-2);font-weight:600;}
+.site-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--brand-2);transition:width .25s ease;
+}
+.site-nav a:hover::after,.site-nav a:focus-visible::after,.site-nav a.active::after{width:100%;}
+.site-nav a:hover,.site-nav a.active{color:var(--brand);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 80% -10%,rgba(47,143,107,.22),transparent 60%),
+    linear-gradient(180deg,#eef7f2,#f6faf8);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.tagline{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand);
+  font-size:.82rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;
+  border:1px solid var(--line);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:1rem 0 .8rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand-2);}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.95rem,1.4vw,1.08rem);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(22,84,63,.25);}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);color:var(--brand-2);}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+  aspect-ratio:4/3;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;}
+.hero-stats div{font-size:.85rem;color:var(--ink-2);}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand);}
+
+/* section */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:60ch;margin-bottom:1.8rem;}
+.section-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.4rem 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;}
+h3{font-size:1.12rem;margin:0 0 .45rem;}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 4px 14px rgba(22,84,63,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdccf;}
+.card .ico{
+  width:2.4rem;height:2.4rem;border-radius:10px;background:var(--brand-soft);
+  display:grid;place-items:center;font-size:1.1rem;margin-bottom:.7rem;
+}
+.card p{color:var(--ink-2);margin:0;font-size:.94rem;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand-2),var(--line));
+}
+.tl-item{position:relative;padding:0 0 1.5rem .6rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item h3{margin-bottom:.2rem;}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.tl-date{font-size:.8rem;font-weight:800;color:var(--brand-2);letter-spacing:.05em;}
+
+/* demo cards */
+.demo-card{position:relative;overflow:hidden;padding:0;}
+.demo-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.demo-card:hover img{transform:scale(1.05);}
+.demo-body{padding:1.1rem 1.2rem 1.3rem;}
+.demo-body p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 .9rem;}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;}
+.chip{
+  font-size:.76rem;font-weight:700;color:var(--brand);background:var(--brand-soft);
+  padding:.2rem .6rem;border-radius:999px;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#fff4e0;border-color:var(--accent);color:#9a6a00;}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{position:relative;flex:1 1 240px;max-width:340px;}
+.search-box input{
+  width:100%;padding:.65rem 1rem .65rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,143,107,.15);}
+.search-box .s-ico{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:.9rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .2s ease;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* quote / feature */
+.feature{
+  background:linear-gradient(135deg,var(--brand),#1e6b51);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,3rem);
+  position:relative;overflow:hidden;
+}
+.feature::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;
+  border-radius:50%;background:rgba(255,255,255,.08);
+}
+.feature p{color:rgba(255,255,255,.9);margin:0 0 .8rem;}
+.feature h2{color:#fff;}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.feature-grid div{background:rgba(255,255,255,.1);border-radius:14px;padding:1rem;text-align:center;}
+.feature-grid strong{display:block;font-size:1.5rem;}
+.feature-grid span{font-size:.82rem;color:rgba(255,255,255,.85);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .plus{transition:transform .25s ease;color:var(--brand-2);font-size:1.2rem;line-height:1;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* news list */
+.news-list{display:grid;gap:.9rem;}
+.news-item{
+  display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:1rem 1.2rem;transition:border-color .2s ease,transform .2s ease;
+}
+.news-item:hover{border-color:#bfdccf;transform:translateX(4px);}
+.news-date{flex:0 0 68px;font-weight:800;color:var(--brand-2);font-size:.85rem;line-height:1.4;}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* footer */
+.site-footer{background:#0f3a2c;color:rgba(255,255,255,.82);padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:rgba(255,255,255,.72);}
+.site-footer a{color:rgba(255,255,255,.82);}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;display:grid;gap:.4rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:rgba(255,255,255,.6);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:100;
+  box-shadow:0 10px 26px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(22,84,63,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;aspect-ratio:16/9;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .site-nav.open{max-height:340px;}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 0;}
+  .site-nav a{display:block;padding:.85rem 1rem;border-bottom:1px solid var(--line);}
+  .site-nav a::after{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem 1.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"利哥最后一战",
+  "url":"https://example.com/lastbattle",
+  "description":"利哥最后一战专题，汇总赛事时间、对阵名单、现场回顾与拳迷讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"利哥最后一战专题"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/lastbattle?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">利</span>
+      利哥最后一战
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">赛事概览</a></li>
+        <li><a href="#schedule">赛程时间</a></li>
+        <li><a href="#roster">对阵名单</a></li>
+        <li><a href="#recap">现场回顾</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">告别战 · 全程记录</span>
+        <h1>利哥<span>最后一战</span>：一场不会被忘记的收官拳赛</h1>
+        <p class="lead">利哥最后一战不是终点，而是把二十余年的训练、伤痛与坚持压缩进几个回合里，留给拳迷一份完整的答案。从赛前称重到场内钟声，专题完整收录了利哥最后一战的每一个节点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看赛程时间 →</a>
+          <a class="btn btn-ghost" href="#recap">阅读现场回顾</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong>回合设定</div>
+          <div><strong>26年</strong>训练生涯</div>
+          <div><strong>8场</strong>同期对阵</div>
+          <div><strong>全天</strong>现场记录</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=1200&q=70" alt="利哥最后一战赛前热身画面，拳馆内的拳手准备登场">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">赛事概览</span>
+        <h2>利哥最后一战，为何值得被完整记录</h2>
+        <p>利哥最后一战确定于本月下旬举行，场地选在城市东侧的拳击中心。对老拳迷而言，这是一场告别；对刚入门的新观众而言，这是一堂了解拳赛流程的公开课。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico">🥊</div>
+          <h3>一条完整的备战线</h3>
+          <p>从体能期到实战期，利哥最后一战的备战节奏被拆成四个阶段。每个阶段都对应明确的训练量与恢复窗口，赛前两周才进入减重与控水环节。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🎯</div>
+          <h3>对阵结构清晰</h3>
+          <p>利哥最后一战安排在当日晚间主赛位置，前后共八场对阵。赛事方把节奏控制在每场之间十五分钟，保证观众情绪不被拉断。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🎟️</div>
+          <h3>观赛方式多样</h3>
+          <p>现场票分三档，看台与内场分区明确。未能到场的观众可通过官方渠道观看直播，回放将于赛后二十四小时内上线。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🧠</div>
+          <h3>战术思路公开</h3>
+          <p>教练组在赛前接受采访时提到，利哥最后一战的核心是控制距离、减少无效出拳。前四回合以试探为主，中段再寻找突破口。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🩺</div>
+          <h3>健康优先原则</h3>
+          <p>赛事医疗团队配置齐全，称重后与每回合间隙都会进行状态确认。利哥最后一战明确以安全完赛为底线，不做冒险式打法。</p>
+        </article>
+        <article class="card">
+          <div class="ico">📣</div>
+          <h3>拳迷共同参与</h3>
+          <p>专题开设了讨论区与留言墙，拳迷可记录自己与利哥最后一战相关的记忆片段，赛后由编委会整理成回顾长文。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">赛程时间</span>
+        <h2>利哥最后一战当日时间轴</h2>
+        <p>以下为赛事方公布的当日流程，时间以现场实际安排为准。建议提前一小时入场，避免安检高峰。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">15:30</span>
+          <h3>入场与安检</h3>
+          <p>观众凭票入场，内场区与看台区分流进入。拳迷可在入口展板前合影，展板记录利哥最后一战的关键年份。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">16:30</span>
+          <h3>垫场赛开打</h3>
+          <p>四场垫场赛依次进行，覆盖不同体重级别。现场大屏会同步显示回合数与计时，方便新观众理解比赛节奏。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">19:00</span>
+          <h3>联合主赛</h3>
+          <p>两场联合主赛登场，均为十回合制。利哥最后一战的主赛在结束后半小时开始，期间安排灯光与场地复核。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">20:30</span>
+          <h3>利哥最后一战主赛</h3>
+          <p>十二回合制，利哥从通道走出，全场灯光调暗。解说团队提前十分钟进入状态，介绍双方技术特点与过往战绩。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">22:10</span>
+          <h3>赛后致意与采访</h3>
+          <p>比赛结束后进行简短致意环节，利哥最后一战的采访安排在场地中央，拳迷可留下合影机会。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roster">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">对阵名单</span>
+        <h2>利哥最后一战前后的八场对阵</h2>
+        <p>点击标签筛选不同级别的对阵，或直接搜索拳手姓名。列表会实时过滤，帮助拳迷快速定位想看的场次。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="search-box">
+          <span class="s-ico">🔍</span>
+          <input type="search" id="rosterSearch" placeholder="搜索拳手姓名或级别…" aria-label="搜索拳手或级别">
+        </div>
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="main">主赛</button>
+        <button class="tag-btn" data-filter="middle">中量级</button>
+        <button class="tag-btn" data-filter="light">轻量级</button>
+      </div>
+      <div class="grid grid-2" id="rosterGrid">
+        <article class="card roster-card" data-cat="main" data-key="利哥 主赛 告别战">
+          <h3>利哥 · 主赛</h3>
+          <p>十二回合制告别战。利哥以稳健见长，中段节奏控制是看点。赛前体重控制在级别上限内侧，状态稳定。</p>
+        </article>
+        <article class="card roster-card" data-cat="main" data-key="陈野 联合主赛 中量级">
+          <h3>陈野 · 联合主赛</h3>
+          <p>十回合制，擅长中距离组合拳。体能储备充足，后三回合往往拉开差距。</p>
+        </article>
+        <article class="card roster-card" data-cat="middle" data-key="林崎 中量级 防守反击">
+          <h3>林崎 · 中量级</h3>
+          <p>防守反击型拳手，步法灵活。面对压迫式打法时，擅长利用角度反击。</p>
+        </article>
+        <article class="card roster-card" data-cat="middle" data-key="赵铭 中量级 前手直拳">
+          <h3>赵铭 · 中量级</h3>
+          <p>前手直拳频率高，喜欢用连续出拳压制。弱点在于近距离缠斗处理。</p>
+        </article>
+        <article class="card roster-card" data-cat="light" data-key="吴桐 轻量级 速度型">
+          <h3>吴桐 · 轻量级</h3>
+          <p>速度型拳手，脚步轻快。闪避后再反击是他的主要得分手段。</p>
+        </article>
+        <article class="card roster-card" data-cat="light" data-key="郑焕 轻量级 重拳">
+          <h3>郑焕 · 轻量级</h3>
+          <p>重拳优势明显，但回合后半段容易掉速。教练组为其安排了分段体能分配。</p>
+        </article>
+        <article class="card roster-card" data-cat="middle" data-key="何洲 垫场赛 新秀">
+          <h3>何洲 · 垫场赛</h3>
+          <p>年轻新秀，首次登上大型场馆。以学习与积累经验为主要目标。</p>
+        </article>
+        <article class="card roster-card" data-cat="light" data-key="孙野 垫场赛 控距">
+          <h3>孙野 · 垫场赛</h3>
+          <p>控距能力出色，风格偏冷静。赛前称重状态良好，具备冲击胜利的条件。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的拳手，试试更换关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <section id="recap">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">现场回顾</span>
+        <h2>利哥最后一战的五个高光片段</h2>
+        <p>赛事结束后，我们整理了现场观众的反馈与影像记录，还原利哥最后一战中最值得回看的几个瞬间。点击卡片上的按钮可以点赞或收藏，方便稍后回看。</p>
+      </div>
+      <div class="grid grid-3" id="recapGrid">
+        <article class="card demo-card" data-id="1">
+          <img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=800&q=70" alt="利哥最后一战开场时拳台灯光亮起的观众视角">
+          <div class="demo-body">
+            <span class="chip">开场</span>
+            <h3>灯暗下来的那十秒</h3>
+            <p>场地灯光逐排熄灭，只有拳台中央亮着。利哥最后一战的开场没有花哨编排，却让全场瞬间安静下来。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-id="1">👍 <span>128</span></button>
+              <button class="icon-btn save-btn" data-id="1">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card demo-card" data-id="2">
+          <img src="https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?auto=format&fit=crop&w=800&q=70" alt="利哥最后一战第三回合中段的近距离缠斗">
+          <div class="demo-body">
+            <span class="chip">第三回合</span>
+            <h3>中段的一次贴靠</h3>
+            <p>对手试图压缩距离，利哥用肩部顶住后迅速后撤。这一连串动作发生在两秒内，是整场最考验经验的时刻。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-id="2">👍 <span>96</span></button>
+              <button class="icon-btn save-btn" data-id="2">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card demo-card" data-id="3">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="利哥最后一战第六回合台边教练组给出的战术提示">
+          <div class="demo-body">
+            <span class="chip">第六回合</span>
+            <h3>台边的三句话</h3>
+            <p>回合间教练只说三句：别抢、守住中轴、看他的脚。利哥点头后喝水，没有多余交流。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-id="3">👍 <span>74</span></button>
+              <button class="icon-btn save-btn" data-id="3">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card demo-card" data-id="4">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=70" alt="利哥最后一战第九回合结束时的计分台与观众欢呼">
+          <div class="demo-body">
+            <span class="chip">第九回合</span>
+            <h3>计分翻转的瞬间</h3>
+            <p>大屏数字更新的那一刻，看台上先是一阵低呼，随后是持续的掌声。利哥最后一战的走势在这一回合被改写。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-id="4">👍 <span>152</span></button>
+              <button class="icon-btn save-btn" data-id="4">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card demo-card" data-id="5">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="利哥最后一战结束后在拳台中央向观众致意">
+          <div class="demo-body">
+            <span class="chip">终场</span>
+            <h3>铃声之后的两分钟</h3>
+            <p>终场铃响，利哥没有立刻庆祝，而是绕拳台走了一圈。利哥最后一战以这种方式收尾，现场很多人站起来鼓掌。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-id="5">👍 <span>203</span></button>
+              <button class="icon-btn save-btn" data-id="5">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card demo-card" data-id="6">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="利哥最后一战赛后在观众席前与拳迷交流">
+          <div class="demo-body">
+            <span class="chip">赛后</span>
+            <h3>观众席前的合影</h3>
+            <p>赛后采访结束，利哥走到看台边与拳迷握手。有观众说，自己看他的比赛已经十几年，这一刻像是给青春盖了个章。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-id="6">👍 <span>177</span></button>
+              <button class="icon-btn save-btn" data-id="6">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="feature">
+        <span class="kicker" style="color:#a8e3ca;">数据一览</span>
+        <h2>用几个数字回看利哥最后一战</h2>
+        <p>数据不是结论，但它能帮助拳迷理解这场告别战的分量。以下统计来自赛事记录与公开资料汇总。</p>
+        <div class="feature-grid">
+          <div><strong>12</strong><span>主赛回合</span></div>
+          <div><strong>8</strong><span>当日对阵场次</span></div>
+          <div><strong>26年</strong><span>训练时长</span></div>
+          <div><strong>3档</strong><span>门票分区</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">最新动态</span>
+        <h2>利哥最后一战相关资讯</h2>
+        <p>赛事前后的公开信息与拳迷反馈，按时间顺序整理如下。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">11-18</span>
+          <p>赛事方公布利哥最后一战的正式对阵名单，主赛确认采用十二回合制，垫场赛覆盖四个级别。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11-24</span>
+          <p>利哥最后一战赛前发布会举行，利哥表示将以完赛为目标，不追求冒险打法，感谢拳迷多年陪伴。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11-29</span>
+          <p>场地完成灯光与计时系统复核，赛场内场区新增两块大屏，方便后排观众看清回合数。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">12-01</span>
+          <p>官方门票余量紧张，内场票已售罄。赛事方提醒务必通过正规渠道购票，避免转让风险。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">12-02</span>
+          <p>利哥最后一战赛前称重完成，双方体重均符合级别要求，状态良好，现场气氛热烈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于利哥最后一战的问答</h2>
+        <p>点击问题展开答案，内容随赛事进展持续补充。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">利哥最后一战的具体时间是什么时候？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>主赛安排在当日晚间二十点半左右开始，具体以现场流程为准。建议提前一小时入场，避开安检高峰。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">现场有哪些票档可以选择？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>分为看台票、内场票与近台票三档，内场与看台分区独立。所有票档均可进入垫场赛观赛区域。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">无法到现场，怎么看利哥最后一战？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>官方渠道提供直播，赛后二十四小时内上线回放。专题页面会同步更新文字战报与关键回合说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">比赛结束后是否安排拳迷交流环节？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>安排有简短的赛后致意和采访，利哥会绕场一周。合影机会视现场秩序与时间安排而定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这场告别战之后利哥还会参加其他活动吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>利哥最后一战之后将以推广与青训工作为主，暂不安排新的正式比赛。相关动态会在本专题持续更新。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>利哥最后一战</h4>
+        <p>利哥最后一战专题页面，完整记录赛事时间、对阵信息、现场回顾与拳迷讨论。所有内容均以拳迷视角整理，帮助更多人了解这场告别战。</p>
+        <p>页面更新于 2026 年 12 月 3 日。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">赛事概览</a></li>
+          <li><a href="#schedule">赛程时间</a></li>
+          <li><a href="#roster">对阵名单</a></li>
+          <li><a href="#recap">现场回顾</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>拳迷服务</h4>
+        <ul>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 利哥最后一战专题 · 拳赛信息与现场记录</span>
+      <span>内容仅供拳迷交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if (btn.classList.contains('liked')) {
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('点赞成功，感谢支持');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (btn.classList.contains('saved')) {
+        btn.classList.remove('saved');
+        btn.textContent = '🔖 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '✓ 已收藏';
+        showToast('已收藏，稍后可回看');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('.roster-card');
+  var searchInput = document.getElementById('rosterSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      if (catOk && qOk) {
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) {
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
